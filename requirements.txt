@@ -4,5 +4,3 @@ matplotlib
 seaborn
 plotly==7.2.0
 streamlit==1.67.0
-
-python -m pip install -r requirements.txt
