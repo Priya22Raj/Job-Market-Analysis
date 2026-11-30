@@ -10,6 +10,63 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
+st.markdown("""
+<style>
+
+/* Main dashboard heading */
+h1 {
+    background: linear-gradient(90deg, #818CF8, #C4B5FD, #2DD4BF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #C4B5FD !important;
+}
+
+/* KPI cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #1E293B, #172033);
+    border: 1px solid #475569;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* KPI values */
+[data-testid="stMetricValue"] {
+    color: #2DD4BF !important;
+    font-weight: 700;
+}
+
+/* KPI labels */
+[data-testid="stMetricLabel"] {
+    color: #C4B5FD !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1E293B, #0F172A);
+    border-right: 1px solid #334155;
+}
+
+/* Plotly charts */
+[data-testid="stPlotlyChart"] {
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+/* Horizontal dividers */
+hr {
+    border-color: #334155 !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
 @st.cache_data
 def load_data():
     return pd.read_csv("data/Deployment_Data.csv")
