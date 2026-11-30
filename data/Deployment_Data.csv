@@ -1,0 +1,1295 @@
+Job Title,Company Name,Industry,Location,min_salary,max_salary,avg_salary,Python,SQL,Excel,Machine Learning,Deep Learning,Tableau,Power BI,AWS,Spark,Hadoop,TensorFlow,PyTorch,Java,C++
+Sr Data Scientist,"Healthfirst
+3.1",Insurance Carriers,"New York, NY",137,171,154.0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"ManTech
+4.2",Research & Development,"Chantilly, VA",137,171,154.0,0,1,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"Analysis Group
+3.8",Consulting,"Boston, MA",137,171,154.0,1,0,0,1,0,0,0,1,0,0,0,0,0,1
+Data Scientist,"INFICON
+3.5",Electrical & Electronic Manufacturing,"Newton, MA",137,171,154.0,1,1,0,1,1,0,0,0,0,0,1,1,0,0
+Data Scientist,"Affinity Solutions
+2.9",Advertising & Marketing,"New York, NY",137,171,154.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"HG Insights
+4.2",Computer Hardware & Software,"Santa Barbara, CA",137,171,154.0,1,0,0,1,0,0,0,0,1,1,1,0,1,0
+Data Scientist / Machine Learning Expert,"Novartis
+3.9",Biotech & Pharmaceuticals,"Cambridge, MA",137,171,154.0,1,0,0,1,0,0,0,0,0,0,0,1,0,1
+Data Scientist,"iRobot
+3.5",Consumer Electronics & Appliances Stores,"Bedford, MA",137,171,154.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Staff Data Scientist - Analytics,"Intuit - Data
+4.4",Computer Hardware & Software,"San Diego, CA",137,171,154.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"XSELL Technologies
+3.6",Enterprise Software & Network Solutions,"Chicago, IL",137,171,154.0,1,1,0,1,1,0,0,0,0,0,1,1,0,0
+Data Scientist,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",137,171,154.0,1,0,0,1,1,0,0,1,0,0,1,0,1,0
+Data Scientist,"1904labs
+4.7",IT Services,"Saint Louis, MO",137,171,154.0,1,1,0,1,0,0,0,0,1,0,1,0,0,0
+"Data Scientist - Statistics, Early Career","PNNL
+3.7",Energy,"Richland, WA",137,171,154.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Modeler,"Old World Industries
+3.1",Chemical Manufacturing,"Northbrook, IL",137,171,154.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Mathematica Policy Research
+3.4",Consulting,"Washington, DC",137,171,154.0,1,0,0,1,0,0,0,1,0,0,0,0,0,0
+Experienced Data Scientist,"Guzman & Griffin Technologies (GGTI)
+4.4",Federal Agencies,"Washington, DC",137,171,154.0,1,1,0,1,1,1,0,0,1,1,1,0,1,1
+Data Scientist - Contract,"Upside Business Travel
+4.1",Internet,Remote,137,171,154.0,1,0,0,1,0,0,0,0,0,0,1,1,0,0
+Data Scientist,"Buckman
+3.5",Chemical Manufacturing,"Memphis, TN",137,171,154.0,1,1,0,1,0,0,0,0,0,1,0,0,1,1
+Data Analyst II,"Insight Enterprises, Inc.
+4.2",Enterprise Software & Network Solutions,"Plano, TX",137,171,154.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Medical Lab Scientist,"Tower Health
+3.5",Health Care Services & Hospitals,"West Grove, PA",137,171,154.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Triplebyte
+3.2",Computer Hardware & Software,"New York, NY",137,171,154.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist/Machine Learning,"PulsePoint
+4.3",Internet,"New York, NY",137,171,154.0,1,0,0,1,0,0,0,0,1,1,0,0,0,0
+Human Factors Scientist,"Exponent
+3.5",Consulting,"Phoenix, AZ",137,171,154.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Business Intelligence Analyst I- Data Insights,"Guardian Life
+3.5",Insurance Carriers,"Appleton, WI",137,171,154.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Spectrum Communications and Consulting
+3.4",Advertising & Marketing,"Chicago, IL",137,171,154.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Oversight Systems
+4.7",Computer Hardware & Software,"Atlanta, GA",137,171,154.0,1,1,0,1,1,0,0,0,0,0,0,1,0,0
+Data Scientist - Risk,"LSQ
+4.2",Investment Banking & Asset Management,"Orlando, FL",137,171,154.0,1,0,1,0,0,1,1,1,1,1,1,0,0,0
+Data Scientist-Human Resources,"MIT Lincoln Laboratory
+3.8",Aerospace & Defense,"Lexington, MA",137,171,154.0,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"Kingfisher Systems
+4.5",Federal Agencies,"McLean, VA",137,171,154.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Formation
+2.8",Enterprise Software & Network Solutions,"San Francisco, CA",137,171,154.0,0,0,0,1,0,0,0,0,1,0,1,0,0,0
+Data Scientist,"Analysis Group
+3.8",Consulting,"Boston, MA",75,131,103.0,1,0,0,1,0,0,0,1,0,0,0,0,0,1
+Data Scientist / Machine Learning Expert,"Novartis
+3.9",Biotech & Pharmaceuticals,"Cambridge, MA",75,131,103.0,1,0,0,1,0,0,0,0,0,0,0,1,0,1
+Data Scientist,"Cohere Health
+5.0",IT Services,"Boston, MA",75,131,103.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Research Statistician- Data Scientist,"Acuity Insurance
+4.8",Insurance Carriers,"Sheboygan, WI",75,131,103.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Chef
+3.6",Enterprise Software & Network Solutions,United States,75,131,103.0,0,0,0,0,0,0,0,1,0,0,0,0,1,1
+Associate Data Scientist,"Puget Sound Energy
+3.3",Utilities,"Bothell, WA",75,131,103.0,0,1,1,1,0,0,0,0,1,1,0,0,0,0
+Business Intelligence Analyst,"Sandhills Global
+2.7",Enterprise Software & Network Solutions,"Lincoln, NE",75,131,103.0,1,1,1,0,0,1,1,0,0,0,0,0,0,0
+Data Scientist,"A Place for Mom
+2.7",Health Care Services & Hospitals,"Overland Park, KS",75,131,103.0,1,1,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"Great-Circle Technologies
+2.2",Enterprise Software & Network Solutions,"Chantilly, VA",75,131,103.0,1,0,0,1,0,0,0,1,1,1,0,0,1,1
+Senior Analyst/Data Scientist,"Edmunds.com
+3.4",Internet,"Santa Monica, CA",75,131,103.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Analyst,"Cambridge Associates, LLC
+3.1",Investment Banking & Asset Management,"Boston, MA",75,131,103.0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Liberty Mutual Insurance
+3.4",Insurance Carriers,"Portsmouth, NH",75,131,103.0,1,0,0,1,0,0,0,1,1,0,0,0,1,0
+Data Analyst I,"Cenlar
+2.6",,"Ewing, NJ",75,131,103.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Scientist - Molecular Biology,"Arsenal Biosciences
+5.0",Biotech & Pharmaceuticals,"South San Francisco, CA",75,131,103.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Eversight
+4.2",Enterprise Software & Network Solutions,"Palo Alto, CA",75,131,103.0,1,0,0,1,1,0,0,0,0,0,0,0,0,0
+"Computational Scientist, Machine Learning","Pfizer
+4.1",Biotech & Pharmaceuticals,"Cambridge, MA",75,131,103.0,1,0,0,1,1,0,0,0,0,0,1,1,0,0
+Senior Data Scientist,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",75,131,103.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Intellectual Ventures
+3.3",Investment Banking & Asset Management,"Bellevue, WA",75,131,103.0,1,0,1,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"GovTech
+3.7",Federal Agencies,"San Francisco, CA",75,131,103.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Quick Base
+4.3",Enterprise Software & Network Solutions,"Cambridge, MA",75,131,103.0,1,1,1,1,0,1,1,0,0,0,0,0,0,0
+Data Analyst,"Giving Assistant
+4.8",Advertising & Marketing,"San Francisco, CA",75,131,103.0,1,1,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Takeda
+3.7",Biotech & Pharmaceuticals,"Cambridge, MA",75,131,103.0,1,1,0,1,1,0,0,0,1,0,1,0,1,0
+Data Scientist,"Netskope
+4.0",Enterprise Software & Network Solutions,"San Francisco, CA",75,131,103.0,1,0,0,1,0,0,0,0,1,0,1,0,0,0
+Jr. Data Engineer,"IT Concepts
+4.8",IT Services,Remote,75,131,103.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+E-Commerce Data Analyst,"iSeatz
+3.5",Enterprise Software & Network Solutions,"New Orleans, LA",75,131,103.0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+Data Analytics Engineer,"Summa Health System
+3.7",Health Care Services & Hospitals,"Akron, OH",75,131,103.0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Benson Hill
+3.5",Biotech & Pharmaceuticals,"Saint Louis, MO",75,131,103.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Product Data Scientist - Ads Data Science,"Twitter
+4.1",Internet,"San Francisco, CA",75,131,103.0,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Postmates - Corporate HQ
+3.2",Express Delivery Services,"San Francisco, CA",75,131,103.0,1,1,0,1,0,0,0,0,1,0,1,1,0,0
+Data Scientist - Intermediate,"Envision LLC
+4.5",Staffing & Outsourcing,"Saint Louis, MO",75,131,103.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"Swiss Re
+3.8",Insurance Agencies & Brokerages,"Fort Wayne, IN",75,131,103.0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Systems & Technology Research
+4.5",Aerospace & Defense,"Woburn, MA",75,131,103.0,1,0,0,1,1,0,0,0,0,0,0,0,0,1
+Data Scientist,"iRobot
+3.5",Consumer Electronics & Appliances Stores,"Bedford, MA",79,131,105.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"HG Insights
+4.2",Computer Hardware & Software,"Santa Barbara, CA",79,131,105.0,1,0,0,1,0,0,0,0,1,1,1,0,1,0
+Global Data Analyst,"Dermalogica
+3.8",Consumer Products Manufacturing,"Carson, CA",79,131,105.0,0,1,1,0,0,1,1,0,0,0,0,0,0,0
+Data Engineer,"Bayview Asset Management
+3.7",Investment Banking & Asset Management,"Coral Gables, FL",79,131,105.0,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+Data Scientist,"Via Transportation
+3.7",Internet,"New York, NY",79,131,105.0,1,1,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Grid Dynamics
+4.0",Enterprise Software & Network Solutions,"Santa Clara, CA",79,131,105.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data & Machine Learning Scientist,"Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Chicago, IL",79,131,105.0,1,1,0,1,1,0,0,1,0,0,1,1,0,0
+Data Scientist - Machine Learning,"CareDx
+2.5",Biotech & Pharmaceuticals,"Brisbane, CA",79,131,105.0,1,0,0,1,1,0,0,0,1,0,1,1,0,0
+Data Engineer (Remote),"IZEA
+4.2",Advertising & Marketing,"Winter Park, FL",79,131,105.0,1,0,0,1,0,0,0,1,1,1,0,0,1,0
+"Data Scientist, Applied Machine Learning - Bay Area","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",79,131,105.0,1,1,0,1,0,0,0,1,0,0,0,0,0,0
+Principal Data Scientist,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",79,131,105.0,1,0,0,1,0,0,0,1,1,1,0,0,0,0
+Business Data Analyst,"Caterpillar
+3.7",Industrial Manufacturing,"Peoria, IL",79,131,105.0,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Purification Scientist,"New England Biolabs
+4.9",Biotech & Pharmaceuticals,"Ipswich, MA",79,131,105.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"Allied Solutions
+3.4",Insurance Agencies & Brokerages,"Carmel, IN",79,131,105.0,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+"Data Engineer, Enterprise Analytics","Healthfirst
+3.1",Insurance Carriers,"New York, NY",79,131,105.0,1,1,1,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"The Knot Worldwide
+3.5",Internet,"Washington, DC",79,131,105.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"IFG Companies
+2.9",Insurance Carriers,"New York, NY",79,131,105.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist 3 (718),"Amyris
+3.3",Biotech & Pharmaceuticals,"Emeryville, CA",79,131,105.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Real World Science, Data Scientist","AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",79,131,105.0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"Powertek
+3.6",IT Services,"Washington, DC",79,131,105.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Object Partners
+4.7",Consulting,"Saint Louis, MO",79,131,105.0,0,1,0,0,0,0,0,1,1,1,0,0,1,0
+Data Scientist - Image and Video Analytics,"The Mom Project
+4.9",Staffing & Outsourcing,"Longmont, CO",79,131,105.0,1,0,0,1,1,0,0,1,1,1,1,0,0,0
+Data Scientist,"Lightspeed Systems
+4.3",Computer Hardware & Software,"Austin, TX",79,131,105.0,1,1,0,1,1,0,0,1,0,0,1,0,0,0
+"Data Science Manager, Payment Acceptance - USA","Stripe
+4.0",Internet,"San Francisco, CA",79,131,105.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"Comprehensive Healthcare
+2.6",Health Care Services & Hospitals,"Yakima, WA",79,131,105.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist / Applied Mathematician,"Fullpower Technologies, Inc.
+4.5",Computer Hardware & Software,"Santa Cruz, CA",79,131,105.0,1,1,0,1,1,0,0,1,0,0,1,1,0,0
+Machine Learning Engineer,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",79,131,105.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Mars
+3.9",Food & Beverage Manufacturing,United States,79,131,105.0,1,0,0,1,0,0,0,1,0,0,0,0,0,0
+Patient Safety- Associate Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",79,131,105.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"NuWave Solutions
+4.4",IT Services,"Springfield, VA",79,131,105.0,1,1,0,1,0,0,0,1,1,1,0,0,1,0
+Senior Data Scientist,"ManTech
+4.2",Research & Development,"Alexandria, VA",79,131,105.0,1,1,0,1,0,1,0,0,1,1,0,0,1,0
+(Sr.) Data Scientist -,"Merrick Bank
+3.6",Banks & Credit Unions,Utah,79,131,105.0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+Data Scientist,"Mathematica Policy Research
+3.4",Consulting,"Washington, DC",99,132,115.5,1,0,0,1,0,0,0,1,0,0,0,0,0,0
+Staff Data Scientist - Analytics,"Intuit - Data
+4.4",Computer Hardware & Software,"San Diego, CA",99,132,115.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Analytics Engineer,"QOMPLX
+3.5",Enterprise Software & Network Solutions,"Reston, VA",99,132,115.5,1,1,0,1,0,0,0,0,1,0,0,0,0,0
+"Data Scientist, Kinship - NYC/Portland","Mars
+3.9",Food & Beverage Manufacturing,"New York, NY",99,132,115.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Data Scientist,"GutCheck
+3.8",Advertising & Marketing,"Denver, CO",99,132,115.5,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+Applied Technology Researcher / Data Scientist,"Inter-American Development Bank
+3.5",Banks & Credit Unions,"Washington, DC",99,132,115.5,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Avlino
+4.9",Enterprise Software & Network Solutions,New Jersey,99,132,115.5,1,0,0,1,0,0,0,0,1,1,1,0,1,1
+Machine Learning Engineer,"Stratagem Group
+4.4",Aerospace & Defense,"Aurora, CO",99,132,115.5,1,0,0,1,1,0,0,1,1,1,1,0,1,1
+Health Data Scientist - Biomedical/Biostats,"Evidation
+4.1",Internet,"Santa Barbara, CA",99,132,115.5,1,0,0,1,1,0,0,0,0,0,1,0,0,0
+Senior Data Scientist,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",99,132,115.5,1,1,0,1,0,0,0,0,1,1,1,0,1,0
+Staff Data Scientist,"Intuit - Data
+4.4",Computer Hardware & Software,"San Diego, CA",99,132,115.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Tecolote Research
+3.8",Aerospace & Defense,"Hill AFB, UT",99,132,115.5,1,1,1,1,0,1,1,0,0,0,0,0,0,0
+Sr Data Engineer (Sr BI Developer),"Tivity Health
+3.2",Health Care Services & Hospitals,"Chandler, AZ",99,132,115.5,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+Data Engineer,"hc1
+2.9",Biotech & Pharmaceuticals,"Indianapolis, IN",99,132,115.5,1,0,0,1,0,0,0,1,0,0,0,0,0,0
+Lead Data Scientist,"HP Inc.
+4.1",Computer Hardware & Software,"San Diego, CA",99,132,115.5,1,0,1,1,0,0,0,1,0,1,0,0,1,0
+Data Scientist,"SAIC
+3.7",Enterprise Software & Network Solutions,"Chantilly, VA",99,132,115.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+RFP Data Analyst,"AllianceBernstein
+3.2",Investment Banking & Asset Management,"Nashville, TN",99,132,115.5,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+Data Analyst,"Big Huge Games
+4.9",Video Games,"Timonium, MD",99,132,115.5,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist (TS/SCI),"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",99,132,115.5,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+Data Engineer,"Phantom AI
+5.0",Computer Hardware & Software,"Burlingame, CA",99,132,115.5,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Noblis
+4.0",Consulting,"Reston, VA",99,132,115.5,1,1,0,1,0,1,0,1,1,1,1,0,1,0
+Data Scientist,"Spring Health
+3.6",Health Care Services & Hospitals,"New York, NY",99,132,115.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Software Engineer - Data Science,"ClearEdge
+4.0",Computer Hardware & Software,"Annapolis Junction, MD",99,132,115.5,1,0,1,1,0,0,0,0,1,1,1,0,1,0
+Data Analyst/Engineer,"AllianceBernstein
+3.2",Investment Banking & Asset Management,"Nashville, TN",99,132,115.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+NGS Scientist,"Arsenal Biosciences
+5.0",Biotech & Pharmaceuticals,"South San Francisco, CA",99,132,115.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"GetWellNetwork
+4.8",Health Care Services & Hospitals,"Bethesda, MD",99,132,115.5,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"TACG Solutions
+4.5",Consulting,"Dayton, OH",99,132,115.5,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Senior Data Engineer,"Scoop
+4.7",Internet,"San Francisco, CA",99,132,115.5,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Senior Data Scientist,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",99,132,115.5,1,0,0,1,1,0,0,1,0,0,1,0,1,0
+Data Engineer,"IZEA
+4.2",Advertising & Marketing,"Winter Park, FL",99,132,115.5,1,0,0,1,0,0,0,1,1,1,0,0,1,0
+Business Intelligence Analyst,"Montway Inc
+3.4",Shipping,"Schaumburg, IL",99,132,115.5,1,1,1,1,0,1,0,0,0,0,0,0,0,0
+Sr. ML/Data Scientist - AI/NLP/Chatbot,"Juniper Networks
+3.8",Telecommunications Services,"Cupertino, CA",99,132,115.5,1,0,0,1,0,0,0,1,1,0,1,0,0,0
+Data Scientist,"1904labs
+4.7",IT Services,"Saint Louis, MO",90,109,99.5,1,1,0,1,0,0,0,0,1,0,1,0,0,0
+Data Scientist,"XSELL Technologies
+3.6",Enterprise Software & Network Solutions,"Chicago, IL",90,109,99.5,1,1,0,1,1,0,0,0,0,0,1,1,0,0
+Data Engineer,"IZEA
+4.2",Advertising & Marketing,"Winter Park, FL",90,109,99.5,1,0,0,1,0,0,0,1,1,1,0,0,1,0
+Sr. ML/Data Scientist - AI/NLP/Chatbot,"Juniper Networks
+3.8",Telecommunications Services,"Cupertino, CA",90,109,99.5,1,0,0,1,0,0,0,1,1,0,1,0,0,0
+Data Scientist,"Notion Labs
+5.0",Enterprise Software & Network Solutions,"San Francisco, CA",90,109,99.5,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Data Engineer,"Lendio
+4.9",Lending,"Lehi, UT",90,109,99.5,1,1,0,0,0,0,0,1,1,1,0,0,0,0
+Data Engineer,"Direct Agents
+4.4",Advertising & Marketing,"Culver City, CA",90,109,99.5,1,1,0,1,0,0,1,0,0,0,0,0,0,0
+Data Scientist,"NAVEX Global
+3.3",Computer Hardware & Software,"Lake Oswego, OR",90,109,99.5,1,1,0,1,0,1,0,0,1,0,0,0,0,0
+Machine Learning Engineer,"Triplebyte
+3.2",Computer Hardware & Software,Remote,90,109,99.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Triplebyte
+3.2",Computer Hardware & Software,Remote,90,109,99.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Data Engineer,"Lendio
+4.9",Lending,"Lehi, UT",90,109,99.5,1,1,0,0,0,0,0,1,1,1,0,0,0,0
+Data Scientist,"Upstart
+4.2",Lending,"San Mateo, CA",90,109,99.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"Envision LLC
+4.5",Staffing & Outsourcing,"San Francisco, CA",90,109,99.5,1,0,0,1,0,1,0,0,1,1,0,0,0,0
+Data Engineer,"AppLovin
+4.8",Video Games,"Palo Alto, CA",90,109,99.5,0,0,0,0,0,0,0,0,1,1,0,0,1,0
+Data Integration and Modeling Engineer,"ISO New England
+3.8",Utilities,"Holyoke, MA",90,109,99.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Tableau Data Engineer 20-0117,"Relativity
+3.7",Enterprise Software & Network Solutions,"Chicago, IL",90,109,99.5,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Tempo Automation
+3.3",Electrical & Electronic Manufacturing,"San Francisco, CA",90,109,99.5,1,1,0,1,0,1,0,1,1,1,0,0,0,0
+AI Data Scientist,"MITRE
+3.3",Federal Agencies,"McLean, VA",90,109,99.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Expedition Technology, Inc.
+5.0",Aerospace & Defense,"Herndon, VA",90,109,99.5,1,0,0,1,1,0,0,0,0,0,1,1,0,1
+Research Scientist Patient Preferences (Remote),"Evidera
+3.8",Biotech & Pharmaceuticals,"Bethesda, MD",90,109,99.5,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Plymouth Rock Assurance
+3.4",Insurance Carriers,"Woodbridge, NJ",90,109,99.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Scientist - Biomarker and Flow Cytometry,"Crown Bioscience
+2.4",Biotech & Pharmaceuticals,"San Diego, CA",90,109,99.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"GNS Healthcare
+2.9",Biotech & Pharmaceuticals,"Cambridge, MA",90,109,99.5,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+Analytics Manager,"OneMagnify
+4.4",Advertising & Marketing,"Dearborn, MI",90,109,99.5,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"SPECTRUM
+2.9","Cable, Internet & Telephone Providers","Maryland Heights, MO",90,109,99.5,1,1,1,1,1,0,0,0,0,1,0,0,0,0
+Staff Scientist- Upstream PD,"Advanced BioScience Laboratories
+2.7",Biotech & Pharmaceuticals,"Rockville, MD",90,109,99.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Procore Technologies
+4.2",Computer Hardware & Software,"Carpinteria, CA",90,109,99.5,1,1,1,1,0,0,0,1,1,1,0,0,0,0
+Sr Scientist - Extractables & Leachables,"Ritedose
+3.5",Biotech & Pharmaceuticals,"Columbia, SC",90,109,99.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ELISA RESEARCH SCIENTIST (CV-15),Covid-19 Search Partners,,"Hauppauge, NY",90,109,99.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sr Data Scientist,"bioMérieux
+4.2",Biotech & Pharmaceuticals,"Saint Louis, MO",90,109,99.5,1,0,1,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",101,165,133.0,1,0,0,1,1,0,0,1,0,0,1,0,1,0
+Experienced Data Scientist,"Guzman & Griffin Technologies (GGTI)
+4.4",Federal Agencies,"Washington, DC",101,165,133.0,1,1,0,1,1,1,0,0,1,1,1,0,1,1
+Machine Learning Engineer,Radical Convergence,,"Reston, VA",101,165,133.0,1,0,0,1,1,0,0,0,0,0,1,1,1,1
+Data Scientist,"Leidos
+3.5",Aerospace & Defense,"Fort Meade, MD",101,165,133.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Demandbase
+4.5",Computer Hardware & Software,"San Francisco, CA",101,165,133.0,1,1,0,1,1,0,0,1,1,0,1,0,0,0
+Say Business Data Analyst,"Shelter Insurance
+4.1",Insurance Carriers,"Columbia, MO",101,165,133.0,1,1,1,1,0,1,0,1,0,0,0,0,0,0
+Geospatial Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Chantilly, VA",101,165,133.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"USAC
+2.7",Telecommunications Services,"Washington, DC",101,165,133.0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Computational Scientist,"General Dynamics Information Technology
+3.4",IT Services,"Vicksburg, MS",101,165,133.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Offerpad
+4.4",Real Estate,"Chandler, AZ",101,165,133.0,1,1,0,1,0,0,1,0,0,0,0,0,0,0
+Senior Data Analyst,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",101,165,133.0,1,1,0,0,0,0,0,0,1,1,0,0,0,0
+Senior Data Analyst,"Autodesk
+4.0",Research & Development,"San Francisco, CA",101,165,133.0,1,1,0,1,0,1,0,0,1,1,0,0,1,0
+Data Engineer,"Magna International Inc.
+3.5",,"Birmingham, AL",101,165,133.0,1,1,0,0,0,0,0,1,1,1,0,0,1,1
+Sr Data Analyst,"United BioSource
+2.3",Biotech & Pharmaceuticals,"Blue Bell, PA",101,165,133.0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Kelly
+3.4",Staffing & Outsourcing,"Chicago, IL",101,165,133.0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+"Machine Learning Scientist - Bay Area, CA","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",101,165,133.0,1,1,0,1,0,0,0,1,0,0,1,1,0,0
+Data Scientist,"C3.ai
+4.7",Enterprise Software & Network Solutions,"Redwood City, CA",101,165,133.0,1,0,0,1,1,0,0,0,0,0,0,0,1,0
+Senior Data Scientist - Algorithms,"Quartet Health
+3.9",Enterprise Software & Network Solutions,"New York, NY",101,165,133.0,1,0,0,1,0,0,0,0,0,1,0,0,0,0
+Data Analyst,"Midland Credit Management
+3.3",Banks & Credit Unions,"San Diego, CA",101,165,133.0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Senior Data & Machine Learning Scientist,"Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Chicago, IL",101,165,133.0,1,1,0,1,1,0,0,1,0,0,1,1,0,0
+Data Engineer,"Resurgent Capital Services
+4.4",Venture Capital & Private Equity,"Cincinnati, OH",101,165,133.0,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+"Data Scientist - Statistics, Early Career","PNNL
+3.7",Energy,"Richland, WA",56,97,76.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Buckman
+3.5",Chemical Manufacturing,"Memphis, TN",56,97,76.5,1,1,0,1,0,0,0,0,0,1,0,0,1,1
+Machine Learning Engineer,"Buckman
+3.5",Federal Agencies,"Memphis, TN",56,97,76.5,1,0,0,1,0,0,0,0,0,0,1,1,0,0
+Research Scientist - Patient-Centered Research (Remote),"Evidera
+3.8",Biotech & Pharmaceuticals,"Bethesda, MD",56,97,76.5,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Jr. Business Data Analyst (position added 6/12/2020),"webfx.com
+4.7",Advertising & Marketing,"Harrisburg, PA",56,97,76.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sr. Data Scientist II,"Argo Group US
+3.5",Insurance Carriers,"New York, NY",56,97,76.5,1,1,0,0,0,0,0,0,1,1,1,1,0,0
+Data Scientist,"BWX Technologies
+3.3",Aerospace & Defense,"Oak Ridge, TN",56,97,76.5,1,0,0,0,1,0,0,0,0,0,1,1,0,1
+Senior Data Analyst,"Life360
+3.9",Internet,"San Francisco, CA",56,97,76.5,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Lead Data Scientist,"MassMutual
+3.7",Insurance Carriers,"Boston, MA",56,97,76.5,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Production Engineer - Statistics/Data Analysis,"Natera
+3.9",Biotech & Pharmaceuticals,"San Carlos, CA",56,97,76.5,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Statistical Scientist,"Genentech
+4.0",Biotech & Pharmaceuticals,"South San Francisco, CA",56,97,76.5,1,0,0,1,1,0,0,0,0,0,0,0,0,0
+Computational Behavioral Scientist,"Ntrepid
+4.2",IT Services,"Herndon, VA",56,97,76.5,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Principal Data Scientist - Machine Learning,"Constant Contact
+3.6",Advertising & Marketing,"Waltham, MA",56,97,76.5,1,0,0,1,0,0,0,1,1,1,0,0,0,0
+Principal Machine Learning Scientist,"Sage Intacct
+4.7",Computer Hardware & Software,"San Francisco, CA",56,97,76.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Shape Security
+4.1",IT Services,"Santa Clara, CA",56,97,76.5,1,0,0,0,0,0,0,1,0,0,0,0,1,0
+Principal Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",56,97,76.5,1,0,1,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"SkillSoniq
+5.0",,"San Francisco, CA",56,97,76.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Data Scientist - R&D Oncology,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"New York, NY",56,97,76.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Joby Aviation
+4.3",,"San Carlos, CA",56,97,76.5,1,1,0,1,0,0,0,1,1,0,0,0,0,0
+"Health Plan Data Analyst, Sr","Cook Children's Health Care System
+3.8",Health Care Services & Hospitals,"Fort Worth, TX",56,97,76.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Principal Scientist/Associate Director, Quality Control and Analytical Technologies","Rubius Therapeutics
+3.8",Biotech & Pharmaceuticals,"Smithfield, RI",56,97,76.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Analytics - Business Assurance Data Analyst,"GreatAmerica Financial Services
+4.6",Lending,"Cedar Rapids, IA",56,97,76.5,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist - Contract,"Upside Business Travel
+4.1",Internet,Remote,79,106,92.5,1,0,0,1,0,0,0,0,0,0,1,1,0,0
+Data Scientist,"Spectrum Communications and Consulting
+3.4",Advertising & Marketing,"Chicago, IL",79,106,92.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Coverent
+4.1",Consulting,"McLean, VA",79,106,92.5,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Mteq
+3.7",Aerospace & Defense,"Fort Belvoir, VA",79,106,92.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Rocket Lawyer
+4.4",Computer Hardware & Software,"San Francisco, CA",79,106,92.5,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+"Senior Data Scientist – Image Analytics, Novartis AI Innovation Lab","Novartis
+3.9",Biotech & Pharmaceuticals,"Cambridge, MA",79,106,92.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Alion Science & Technology
+3.6",Research & Development,"Linthicum Heights, MD",79,106,92.5,1,0,1,0,0,0,0,1,0,0,0,0,1,0
+Data Science Instructor,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",79,106,92.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Senior Business Intelligence Analyst,"Protolabs
+3.7",Miscellaneous Manufacturing,"Maple Plain, MN",79,106,92.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+In-Line Inspection Data Analyst,"Quest Integrity
+2.9",Oil & Gas Services,"Tulsa, OK",79,106,92.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist - TS/SCI FSP or CI Required,"Phoenix Operations Group
+5.0",IT Services,"Annapolis Junction, MD",79,106,92.5,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Dice.com
+3.4",Staffing & Outsourcing,"Newton, MA",79,106,92.5,0,1,0,1,1,0,0,0,0,0,1,1,0,0
+Senior Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",79,106,92.5,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist - TS/SCI Required,"Phoenix Operations Group
+5.0",IT Services,"Baltimore, MD",79,106,92.5,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Science Software Engineer,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",79,106,92.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+ENGINEER - COMPUTER SCIENTIST - RESEARCH COMPUTER SCIENTIST - SIGNAL PROCESSING - SAN ANTONIO OR,"Southwest Research Institute
+3.9",Research & Development,"Oklahoma City, OK",79,106,92.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+AI Ops Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",79,106,92.5,1,1,0,1,0,0,0,1,1,1,0,0,0,0
+"Intelligence Data Analyst, Senior","The Buffalo Group
+4.3",IT Services,"Fort Belvoir, VA",79,106,92.5,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Analytics Manager - Data Mart,"Central California Alliance for Health
+3.5",Health Care Services & Hospitals,"Scotts Valley, CA",79,106,92.5,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Modeler (Analytical Systems),"MassMutual
+3.7",Insurance Carriers,"Boston, MA",79,106,92.5,0,1,0,0,0,0,0,0,1,1,0,0,0,0
+"Senior Machine Learning Scientist - Bay Area, CA","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",79,106,92.5,1,1,0,1,0,0,0,1,0,0,1,1,0,0
+Report Writer-Data Analyst,"Security Finance Corporation of Spartanburg
+3.1",Lending,"Spartanburg, SC",79,106,92.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist/Machine Learning,"PulsePoint
+4.3",Internet,"New York, NY",71,123,97.0,1,0,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist - Risk,"LSQ
+4.2",Investment Banking & Asset Management,"Orlando, FL",71,123,97.0,1,0,1,0,0,1,1,1,1,1,1,0,0,0
+Data Engineer,"Resurgent Capital Services
+4.4",Venture Capital & Private Equity,"Cincinnati, OH",71,123,97.0,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+Staff Data Scientist - Pricing,"Opendoor
+3.6",Real Estate,"San Francisco, CA",71,123,97.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Global Data Management Inc
+4.5",IT Services,"Hartford, CT",71,123,97.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Photon Infotech
+3.0",IT Services,"Chicago, IL",71,123,97.0,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"REE
+5.0",Transportation Equipment Manufacturing,United States,71,123,97.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Riverside Research Institute
+3.6",Federal Agencies,"Beavercreek, OH",71,123,97.0,1,0,0,1,0,0,0,0,0,0,1,1,0,0
+Equity Data Insights Analyst - Quantitative Analyst,"T. Rowe Price
+3.6",Investment Banking & Asset Management,"Baltimore, MD",71,123,97.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Encode, Inc.",IT Services,"Norfolk, VA",71,123,97.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Research Scientist - Patient-Centered Research (Remote),"Evidera
+3.8",Biotech & Pharmaceuticals,"Bethesda, MD",71,123,97.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"BWX Technologies
+3.3",Aerospace & Defense,"Oak Ridge, TN",71,123,97.0,1,0,0,0,1,0,0,0,0,0,1,1,0,1
+Operations Data Analyst,"Brighthouse Financial
+3.8",Insurance Carriers,"Charlotte, NC",71,123,97.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sr. Data Scientist II,"Argo Group US
+3.5",Insurance Carriers,"New York, NY",71,123,97.0,1,1,0,0,0,0,0,0,1,1,1,1,0,0
+Data Scientist,"II-VI Incorporated
+3.3",Telecommunications Manufacturing,"Champaign, IL",71,123,97.0,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+Data Scientist,"Surya Systems
+4.6",Computer Hardware & Software,"San Francisco, CA",71,123,97.0,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+Data Scientist,"PayPal
+3.8",Internet,Texas,71,123,97.0,1,0,0,1,0,0,0,0,1,1,0,0,1,0
+Senior Data Analyst,"Life360
+3.9",Internet,"San Francisco, CA",71,123,97.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Predictive Research Inc
+3.9",Consulting,"Plano, TX",71,123,97.0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+Data Scientist,"Oversight Systems
+4.7",Computer Hardware & Software,"Atlanta, GA",90,124,107.0,1,1,0,1,1,0,0,0,0,0,0,1,0,0
+Senior Research Statistician- Data Scientist,"Acuity Insurance
+4.8",Insurance Carriers,"Sheboygan, WI",90,124,107.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Software Data Engineer,"1010data
+3.1",Computer Hardware & Software,"New York, NY",90,124,107.0,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"Gigya
+3.6",Enterprise Software & Network Solutions,"Palo Alto, CA",90,124,107.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Real World Evidence (RWE) Scientist,"Genesis Research
+5.0",Biotech & Pharmaceuticals,"Hoboken, NJ",90,124,107.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Sanofi
+3.7",Biotech & Pharmaceuticals,"Cambridge, MA",90,124,107.0,1,1,0,1,1,1,0,0,0,0,0,0,0,0
+Data Scientist,"XPO Logistics
+3.7",Transportation Management,"Lebanon, IN",90,124,107.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Scientist,"Trace Data
+3.9",Insurance Carriers,"Oakland, CA",90,124,107.0,1,1,0,1,1,0,0,0,1,0,1,1,0,0
+Data Scientist,"Descript
+4.3",,"San Francisco, CA",90,124,107.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Computer Scientist 1,"Rincon Research Corporation
+4.2",Aerospace & Defense,"Melbourne, FL",90,124,107.0,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Lead Data Scientist,"MassMutual
+3.7",Insurance Carriers,"Boston, MA",90,124,107.0,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"Better Hire
+4.0",,"Birmingham, AL",90,124,107.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Parker Hannifin
+3.3",Industrial Manufacturing,"Cleveland, OH",90,124,107.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"Gallup
+4.1",Consulting,"New York, NY",90,124,107.0,1,0,1,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Insider Inc
+3.3",News Outlet,"New York, NY",90,124,107.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Rapid Value Solutions
+3.9",IT Services,"San Francisco, CA",90,124,107.0,1,1,0,1,1,0,0,1,0,0,0,1,0,0
+Environmental Data Science,"Battelle
+3.1",Research & Development,"Norwell, MA",90,124,107.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Computational Behavioral Scientist,"Ntrepid
+4.2",IT Services,"Herndon, VA",90,124,107.0,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"The Drive Media, Inc.
+5.0",,"New York, NY",90,124,107.0,1,1,1,1,0,0,0,0,0,0,1,0,0,0
+Staff BI and Data Engineer,"Affinity Solutions
+2.9",Advertising & Marketing,"San Jose, CA",90,124,107.0,1,1,0,0,0,1,0,0,1,0,0,0,0,0
+Principal Machine Learning Scientist,"Sage Intacct
+4.7",Computer Hardware & Software,"San Francisco, CA",90,124,107.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Principal Data Scientist - Machine Learning,"Constant Contact
+3.6",Advertising & Marketing,"Waltham, MA",90,124,107.0,1,0,0,1,0,0,0,1,1,1,0,0,0,0
+Data Scientist-Human Resources,"MIT Lincoln Laboratory
+3.8",Aerospace & Defense,"Lexington, MA",91,150,120.5,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Associate Data Scientist,"Puget Sound Energy
+3.3",Utilities,"Bothell, WA",91,150,120.5,0,1,1,1,0,0,0,0,1,1,0,0,0,0
+"Data Scientist - Statistics, Mid-Career","Pacific Northwest National Laboratory
+3.7",Energy,"Richland, WA",91,150,120.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Director of Data Science,"Analysis Group
+3.8",Consulting,"Boston, MA",91,150,120.5,1,1,0,0,0,0,0,1,0,0,0,0,1,1
+Data Scientist,"US Pharmacopeia
+3.2",Biotech & Pharmaceuticals,"Rockville, MD",91,150,120.5,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Itlize Global
+4.6",IT Services,"Piscataway, NJ",91,150,120.5,1,0,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"eBay
+3.5",Internet,"San Jose, CA",91,150,120.5,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+"Data Engineer, Digital & Comp Pathology","Paige
+5.0",Enterprise Software & Network Solutions,"New York, NY",91,150,120.5,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+Data Engineer,"Shape Security
+4.1",IT Services,"Santa Clara, CA",91,150,120.5,1,0,0,0,0,0,0,1,0,0,0,0,1,0
+"Manager / Lead, Data Science & Analytics","ABIOMED
+4.1",Biotech & Pharmaceuticals,"Danvers, MA",91,150,120.5,1,1,1,1,0,1,1,0,0,0,1,0,0,1
+Data Scientist,"Comcast
+3.5",,"New York, NY",91,150,120.5,1,1,0,1,0,1,0,1,0,0,0,0,0,0
+Data Scientist,"Metronome, LLC
+3.2",IT Services,"Vienna, VA",91,150,120.5,1,1,0,0,1,0,0,0,1,0,0,0,0,0
+Data Scientist,"SkillSoniq
+5.0",,"San Francisco, CA",91,150,120.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Lawrence Livermore National Lab
+4.7",Federal Agencies,"Livermore, CA",91,150,120.5,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Diversity and Inclusion Data Analyst,"FHLBank Pittsburgh
+3.8",Banks & Credit Unions,"Pittsburgh, PA",91,150,120.5,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Jacobs
+3.6",Architectural & Engineering Services,"Herndon, VA",91,150,120.5,1,1,0,1,1,1,0,0,1,1,1,0,1,0
+Data Scientist,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",91,150,120.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Underwriters Laboratories
+3.3",Consulting,"Northbrook, IL",91,150,120.5,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Altus Group
+3.7",Real Estate,"Irvine, CA",91,150,120.5,1,1,0,0,0,1,0,1,0,0,0,0,1,0
+Data Scientist,"Jobot
+5.0",Staffing & Outsourcing,"Irvine, CA",91,150,120.5,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+Data Scientist,Trovetechs Inc,,"San Francisco, CA",91,150,120.5,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+Senior Analyst/Data Scientist,"Edmunds.com
+3.4",Internet,"Santa Monica, CA",141,225,183.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Cohere Health
+5.0",IT Services,"Boston, MA",141,225,183.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Trovetechs Inc,,"San Francisco, CA",141,225,183.0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+Senior Data Scientist - R&D Oncology,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"New York, NY",141,225,183.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Oshkosh Corporation
+4.2",Transportation Equipment Manufacturing,"Oshkosh, WI",141,225,183.0,1,1,0,0,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"Joby Aviation
+4.3",,"San Carlos, CA",141,225,183.0,1,1,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,"Mackin
+3.4",Architectural & Engineering Services,"Menlo Park, CA",141,225,183.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,PETADATA,,"San Francisco, CA",141,225,183.0,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+Data Scientist,"VBeyond Corporation
+4.4",Staffing & Outsourcing,"Dallas, TX",141,225,183.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist Machine Learning,"Leidos
+3.5",Aerospace & Defense,"Arlington, VA",141,225,183.0,1,0,0,1,1,0,0,0,0,0,1,1,0,0
+Data Scientist,"Take-Two
+3.7",Video Games,"San Francisco, CA",141,225,183.0,1,1,0,1,1,1,0,1,1,0,1,1,0,0
+Data Scientist,"Colony Brands
+3.7",Food & Beverage Stores,"Monroe, WI",141,225,183.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Capio Group
+4.1",Health Care Services & Hospitals,"Sacramento, CA",141,225,183.0,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"SleePare
+3.4",Other Retail Stores,"New York, NY",141,225,183.0,1,1,0,0,1,0,0,0,1,0,0,0,1,0
+Data Analyst,"ShorePoint
+4.5",IT Services,"Reston, VA",141,225,183.0,0,1,0,1,0,1,1,0,0,0,0,0,0,0
+Data Scientist,"Dolphin
+3.5","Hotels, Motels, & Resorts","New York, NY",141,225,183.0,1,1,0,1,0,0,0,0,1,0,1,1,0,0
+Data Scientist,"TE Connectivity
+3.6",Electrical & Electronic Manufacturing,"Hampton, VA",141,225,183.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"State of Virginia
+3.2",State & Regional Agencies,"Richmond, VA",141,225,183.0,1,1,0,0,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"TA Digital
+3.7",Computer Hardware & Software,"New York, NY",141,225,183.0,1,1,0,1,1,0,0,1,0,0,0,0,1,0
+Data Scientist,"Market America Inc
+4.0",Other Retail Stores,"Monterey, CA",141,225,183.0,1,0,0,1,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"Triplebyte
+3.2",Computer Hardware & Software,"Chicago, IL",145,225,185.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Kingfisher Systems
+4.5",Federal Agencies,"McLean, VA",145,225,185.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Chief Scientist,"TrueAccord
+3.4",Enterprise Software & Network Solutions,Remote,145,225,185.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"ALTA IT Services
+3.9",IT Services,"Woodlawn, MD",145,225,185.0,1,1,0,1,0,1,0,0,0,0,1,1,0,0
+Data Scientist,"Kollasoft Inc.
+3.2",IT Services,United States,145,225,185.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Kollasoft Inc.
+3.2",,"New York, NY",145,225,185.0,1,0,0,1,1,0,0,0,0,0,0,0,1,0
+Data Scientist,"ASRC Federal Holding Company
+3.4",Aerospace & Defense,"Reston, VA",145,225,185.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Adwait Algorithm
+4.4",IT Services,"New York, NY",145,225,185.0,1,0,0,1,1,0,0,0,1,1,1,1,1,0
+"Health Plan Data Analyst, Sr","Cook Children's Health Care System
+3.8",Health Care Services & Hospitals,"Fort Worth, TX",145,225,185.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Principal Scientist/Associate Director, Quality Control and Analytical Technologies","Rubius Therapeutics
+3.8",Biotech & Pharmaceuticals,"Smithfield, RI",145,225,185.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Cambridge FX
+3.5",Financial Transaction Processing,"Atlanta, GA",145,225,185.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Metromile
+3.8",Insurance Carriers,"San Francisco, CA",145,225,185.0,1,1,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,"Criteo
+3.9",Internet,"Ann Arbor, MI",145,225,185.0,1,0,0,1,0,0,0,0,1,1,1,0,1,1
+Data Scientist,"Advance Sourcing Concepts
+3.4",,"Pittsburgh, PA",145,225,185.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Enterprise Solutions Inc
+3.8",Staffing & Outsourcing,"New York, NY",145,225,185.0,1,0,1,1,0,1,0,0,0,0,0,0,0,0
+Analytics - Business Assurance Data Analyst,"GreatAmerica Financial Services
+4.6",Lending,"Cedar Rapids, IA",145,225,185.0,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,Microagility,Consulting,"New York, NY",145,225,185.0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Conch Technologies, Inc
+4.6",Consulting,"Concord, CA",145,225,185.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Development Scientist, Voltaren","GSK
+3.9",Biotech & Pharmaceuticals,"Richmond, VA",145,225,185.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Rainmaker Resources, LLC",,"Cincinnati, OH",145,225,185.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"GovTech
+3.7",Federal Agencies,"San Francisco, CA",79,147,113.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Intellectual Ventures
+3.3",Investment Banking & Asset Management,"Bellevue, WA",79,147,113.0,1,0,1,1,0,0,0,0,0,0,0,0,1,1
+Data Engineer,"Rocket Lawyer
+4.4",Computer Hardware & Software,"San Francisco, CA",79,147,113.0,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+Data Scientist,"22nd Century Technologies
+3.7",IT Services,"Oakland, CA",79,147,113.0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Huxley
+3.3",Staffing & Outsourcing,"San Francisco, CA",79,147,113.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"FM Systems
+3.4",Computer Hardware & Software,"Boston, MA",79,147,113.0,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,B4Corp,IT Services,"Reston, VA",79,147,113.0,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Machine Learning Engineer,"Mteq
+3.7",Aerospace & Defense,"Fort Belvoir, VA",79,147,113.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Principal Data & Analytics Platform Engineer,"Blue Cross and Blue Shield of North Carolina
+3.7",Insurance Carriers,"Durham, NC",79,147,113.0,1,1,0,0,0,0,0,1,1,0,0,0,0,0
+Machine Learning Engineer/Scientist,"Jane Street
+4.8",Investment Banking & Asset Management,"New York, NY",79,147,113.0,0,0,0,1,0,0,0,0,0,0,1,1,0,0
+Data Scientist,"SSATI
+5.0",Computer Hardware & Software,"McLean, VA",79,147,113.0,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+"Senior Data Scientist – Image Analytics, Novartis AI Innovation Lab","Novartis
+3.9",Biotech & Pharmaceuticals,"Cambridge, MA",79,147,113.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Solving IT International Inc
+3.4",,"Chicago, IL",79,147,113.0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"The Davey Tree Expert Company
+3.3",Timber Operations,"Kent, OH",79,147,113.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Scientist,"Centauri
+4.6",Aerospace & Defense,"Reston, VA",79,147,113.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Stride Search,,"San Francisco, CA",79,147,113.0,1,0,0,1,0,0,0,0,0,0,0,0,1,0
+Machine Learning Engineer,"Software Engineering Institute
+2.6",Colleges & Universities,"Pittsburgh, PA",79,147,113.0,1,0,0,1,0,0,0,0,0,0,1,1,1,0
+Data Analyst - Unilever Prestige,"Dermalogica
+3.8",Consumer Products Manufacturing,"Carson, CA",79,147,113.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"TechProjects
+4.8",IT Services,"New York, NY",79,147,113.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+"VP, Data Science","7Park Data
+3.9",Research & Development,"New York, NY",79,147,113.0,1,0,0,1,1,0,0,0,1,0,0,0,0,0
+Data Scientist,"Netskope
+4.0",Enterprise Software & Network Solutions,"Santa Clara, CA",122,146,134.0,1,0,0,1,0,0,0,0,1,0,1,0,0,0
+Data Scientist,"Eversight
+4.2",Enterprise Software & Network Solutions,"Palo Alto, CA",122,146,134.0,1,0,0,1,1,0,0,0,0,0,0,0,0,0
+Senior Business Intelligence Analyst,"Protolabs
+3.7",Miscellaneous Manufacturing,"Maple Plain, MN",122,146,134.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Ameritas Life Insurance Corp
+3.0",Insurance Agencies & Brokerages,"Cincinnati, OH",122,146,134.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer - Kafka,"Western Digital
+3.5",Computer Hardware & Software,"San Jose, CA",122,146,134.0,1,0,0,1,1,0,0,1,1,1,0,0,1,1
+Data Scientist,"Shimento, Inc.
+2.9",,"Santa Clara, CA",122,146,134.0,1,0,0,1,1,0,0,0,1,1,1,1,1,0
+Data Scientist,"Averity
+5.0",Staffing & Outsourcing,"New York, NY",122,146,134.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Praxis Engineering
+4.7",Computer Hardware & Software,"Chantilly, VA",122,146,134.0,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,Point72 Ventures,,"Palo Alto, CA",122,146,134.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Decision Scientist,"Johns Hopkins University Applied Physics Laboratory
+4.5",Aerospace & Defense,"Laurel, MD",122,146,134.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Cambridge Mobile Telematics
+4.9",Enterprise Software & Network Solutions,"Cambridge, MA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Science All Star Program - Data Engineer Track,"Blend360
+4.6",Consulting,"Columbia, MD",122,146,134.0,1,1,0,1,0,0,0,1,1,1,0,0,1,0
+Data Scientist - TS/SCI FSP or CI Required,"Phoenix Operations Group
+5.0",IT Services,"Annapolis Junction, MD",122,146,134.0,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Analyst,"Nolij Consulting
+3.9",Consulting,"Falls Church, VA",122,146,134.0,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",122,146,134.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Senior Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",122,146,134.0,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Quick Base
+4.3",Enterprise Software & Network Solutions,"Cambridge, MA",112,116,114.0,1,1,1,1,0,1,1,0,0,0,0,0,0,0
+Data Scientist,"Takeda
+3.7",Biotech & Pharmaceuticals,"Cambridge, MA",112,116,114.0,1,1,0,1,1,0,0,0,1,0,1,0,1,0
+Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",112,116,114.0,1,1,0,1,1,1,0,0,1,1,0,0,1,1
+ENGINEER - COMPUTER SCIENTIST - RESEARCH COMPUTER SCIENTIST - SIGNAL PROCESSING - SAN ANTONIO OR,"Southwest Research Institute
+3.9",Research & Development,"Oklahoma City, OK",112,116,114.0,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Compass Consulting Group
+4.7",Consulting,"Thousand Oaks, CA",112,116,114.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Science Software Engineer,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",112,116,114.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+AI Ops Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",112,116,114.0,1,1,0,1,0,0,0,1,1,1,0,0,0,0
+Data Scientist,"SolutionIT, Inc.
+4.4",,"Edison, NJ",112,116,114.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Perspecta
+3.2",Aerospace & Defense,"Adelphi, MD",112,116,114.0,1,0,0,1,0,0,0,0,0,1,0,0,1,1
+Data Scientist,"Smith Hanley Associates
+4.5",Staffing & Outsourcing,"Washington, DC",112,116,114.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Scientist - Machine Learning,"Allen Institute
+3.5",Research & Development,"Seattle, WA",112,116,114.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Eliassen Group
+4.4",Staffing & Outsourcing,"Plano, TX",112,116,114.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Bayside Solutions
+3.1",Staffing & Outsourcing,"Sunnyvale, CA",112,116,114.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Sr. Data Scientist,"Evolve Vacation Rental
+3.5",Travel Agencies,"Denver, CO",112,116,114.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"AgreeYa Solutions
+3.8",IT Services,"Thousand Oaks, CA",112,116,114.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Carolina Power & Light Co
+3.7",Energy,"McLean, VA",112,116,114.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Analytics Manager - Data Mart,"Central California Alliance for Health
+3.5",Health Care Services & Hospitals,"Scotts Valley, CA",112,116,114.0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Modeler (Analytical Systems),"MassMutual
+3.7",Insurance Carriers,"Boston, MA",112,116,114.0,0,1,0,0,0,0,0,0,1,1,0,0,0,0
+Applied AI Scientist / Engineer,"New Iron Group, Inc.
+5.0",Computer Hardware & Software,"Boston, MA",112,116,114.0,1,1,0,1,1,0,0,0,0,0,1,0,0,0
+"Data Engineer (Analytics, SQL, Python, AWS)","Travelers
+4.0",Insurance Carriers,"Hartford, CT",112,116,114.0,1,1,0,0,0,0,0,1,1,0,0,0,0,0
+Senior Data Analyst - Finance & Platform Analytics,"Twitch
+3.6",Internet,"San Francisco, CA",112,116,114.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",110,163,136.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Market Research Data Scientist,"GutCheck
+3.8",Advertising & Marketing,"Denver, CO",110,163,136.5,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+IT Partner Digital Health Technology and Data Science,"Biogen
+3.6",Biotech & Pharmaceuticals,"Cambridge, MA",110,163,136.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,HireAi,,"San Francisco, CA",110,163,136.5,1,1,0,1,0,1,0,0,1,0,0,0,1,1
+Data Scientist,HireAi,,"San Francisco, CA",110,163,136.5,1,1,0,1,0,1,0,0,1,0,0,0,1,1
+"Senior Machine Learning Scientist - Bay Area, CA","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",110,163,136.5,1,1,0,1,0,0,0,1,0,0,1,1,0,0
+"Software Engineer (Data Scientist, C,C++,Linux,Unix) - SISW - MG","Mentor Graphics
+4.1",Computer Hardware & Software,"Fremont, CA",110,163,136.5,1,0,0,1,0,0,0,0,0,0,1,0,0,1
+Senior Clinical Data Scientist Programmer,"WCG (WIRB-Copernicus Group)
+3.6",Biotech & Pharmaceuticals,"Hamilton, NJ",110,163,136.5,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+Data Engineer,"Kingfisher Systems
+4.5",Federal Agencies,"Falls Church, VA",110,163,136.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Computer Vision / Deep Learning Scientist,"Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Chicago, IL",110,163,136.5,0,0,0,1,1,0,0,1,0,0,1,1,0,0
+Data Solutions Engineer - Data Modeler,"Liberty Mutual Insurance
+3.4",Insurance Carriers,"Indianapolis, IN",110,163,136.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Visionary Integration Professionals
+4.3",IT Services,"Washington, DC",110,163,136.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist (TS/SCI w/ Poly),"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",110,163,136.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Weapons and Sensors Engineer/Scientist,"Dynetics
+4.0",Aerospace & Defense,"Huntsville, AL",110,163,136.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Applied Computer Scientist,"Systems & Technology Research
+4.5",Aerospace & Defense,"Woburn, MA",110,163,136.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Senior Data Analyst,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",110,163,136.5,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Cloud Data Engineer (Azure),"Navy Federal Credit Union
+3.9",Banks & Credit Unions,"Merrifield, VA",110,163,136.5,0,1,0,0,0,1,1,0,0,0,0,0,0,0
+"Lead Certified Clinical Laboratory Scientist - Saturday - Tuesday, 8:00pm - 6:30am shift","Exact Sciences Corporation
+4.0",Health Care Services & Hospitals,"Madison, WI",110,163,136.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sr. Data Analyst,"Community Behavioral Health
+3.6",Health Care Services & Hospitals,"Philadelphia, PA",110,163,136.5,0,1,1,0,0,1,1,0,0,0,0,0,0,0
+Senior Scientist - Toxicologist - Product Integrity (Stewardship),"Reynolds American
+3.3",Consumer Products Manufacturing,"Winston-Salem, NC",110,163,136.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Senior Machine Learning Engineer,"LifeOmic
+5.0",Enterprise Software & Network Solutions,"Raleigh, NC",110,163,136.5,0,0,0,1,0,0,0,1,1,0,1,1,0,0
+Product Data Scientist - Ads Data Science,"Twitter
+4.1",Internet,"San Francisco, CA",124,198,161.0,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Postmates - Corporate HQ
+3.2",Express Delivery Services,"San Francisco, CA",124,198,161.0,1,1,0,1,0,0,0,0,1,0,1,1,0,0
+Data Scientist,"Visionist, Inc.
+4.9",Enterprise Software & Network Solutions,"Columbia, MD",124,198,161.0,1,0,0,1,1,1,0,0,1,1,1,0,1,0
+Data Scientist,Navio,,"San Mateo, CA",124,198,161.0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Data Scientist,"Concerto HealthAI
+3.3",Biotech & Pharmaceuticals,"Boston, MA",124,198,161.0,1,0,0,1,0,0,0,0,0,0,0,0,0,1
+Data Scientist,Evolvinc,IT Services,"Burbank, CA",124,198,161.0,1,1,0,1,0,0,0,1,1,1,1,0,1,0
+Data Scientist,"PROPRIUS
+5.0",Enterprise Software & Network Solutions,"Sunnyvale, CA",124,198,161.0,1,0,0,1,0,1,0,0,1,1,0,0,1,1
+Data Scientist,"TECHNOCRAFT Solutions
+3.4",Advertising & Marketing,"San Ramon, CA",124,198,161.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"Latitude, Inc.
+4.1",Consulting,"Washington, DC",124,198,161.0,1,1,0,1,0,1,0,0,0,0,0,0,1,1
+Data Scientist,"Royce Geospatial
+5.0",Aerospace & Defense,"Springfield, VA",124,198,161.0,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"CyberCoders
+4.2",Staffing & Outsourcing,"Phoenix, AZ",124,198,161.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Booz Allen Hamilton Inc.
+3.7",Consulting,"Oxnard, CA",124,198,161.0,1,0,0,1,1,1,0,0,0,1,0,0,0,0
+Data Scientist,"Burns & McDonnell
+3.8",Architectural & Engineering Services,"Kansas City, MO",124,198,161.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"InvenTech Info
+4.8",IT Services,"Jersey City, NJ",124,198,161.0,1,1,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Robert Half
+3.5",Staffing & Outsourcing,"Manchester, NH",124,198,161.0,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Analytics - Business Assurance Data Analyst,"GreatAmerica Financial Services
+4.6",Lending,"Cedar Rapids, IA",124,198,161.0,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Conflux Systems Inc.
+4.5",Accounting,"Winters, TX",124,198,161.0,1,1,0,1,1,0,0,1,1,1,0,0,0,0
+Data Scientist,"Criteo
+3.9",Internet,"Ann Arbor, MI",124,198,161.0,1,0,0,1,0,0,0,0,1,1,1,0,1,1
+Data Scientist,"Voice
+3.4",,"Brooklyn, NY",124,198,161.0,1,0,0,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,Microagility,Consulting,"New York, NY",124,198,161.0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Coverent
+4.1",Consulting,"McLean, VA",124,198,161.0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Via Transportation
+3.7",Internet,"New York, NY",79,133,106.0,1,1,0,1,0,1,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Benson Hill
+3.5",Biotech & Pharmaceuticals,"Saint Louis, MO",79,133,106.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Conch Technologies, Inc
+4.6",Consulting,"Concord, CA",79,133,106.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Falcon IT & Staffing Solutions,,"Fort Belvoir, VA",79,133,106.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Rainmaker Resources, LLC",,"Cincinnati, OH",79,133,106.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Rocket Lawyer
+4.4",Computer Hardware & Software,"San Francisco, CA",79,133,106.0,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+Data Scientist,"DataLab USA
+3.6",IT Services,"Germantown, MD",79,133,106.0,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Werner Enterprises Inc
+3.1",Logistics & Supply Chain,"Omaha, NE",79,133,106.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"PeopleCom
+5.0",,"McLean, VA",79,133,106.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist - Machine Learning,"VANTA Partners
+5.0",Staffing & Outsourcing,"Open Fork, VA",79,133,106.0,1,0,0,1,0,0,0,0,1,0,1,0,0,0
+Data Scientist,B4Corp,IT Services,"Reston, VA",79,133,106.0,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Blue Icy Water, LLC",,United States,79,133,106.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Farmer's Business Network, Inc.
+3.5",Farm Support Services,"San Carlos, CA",79,133,106.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Sonde Health,Health Care Services & Hospitals,"Boston, MA",79,133,106.0,1,0,0,1,1,0,0,1,0,0,0,0,0,1
+Data Scientist,"Maxiom
+5.0",,"Ashburn, VA",79,133,106.0,1,1,0,0,0,1,0,0,0,1,0,0,1,1
+Data Scientist,"Change Healthcare
+2.7",IT Services,"Lombard, IL",79,133,106.0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"DCS Corp
+4.1",Research & Development,"Hampton, VA",79,133,106.0,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Hive (CA)
+2.1",Telecommunications Services,"San Francisco, CA",79,133,106.0,1,1,0,1,1,0,0,0,1,1,0,0,0,1
+Machine Learning Engineer/Scientist,"Jane Street
+4.8",Investment Banking & Asset Management,"New York, NY",79,133,106.0,0,0,0,1,0,0,0,0,0,0,1,1,0,0
+Data Scientist - Intermediate,"Envision LLC
+4.5",Staffing & Outsourcing,"Saint Louis, MO",69,116,92.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Principal Data Scientist,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",69,116,92.5,1,0,0,1,0,0,0,1,1,1,0,0,0,0
+Data Scientist,"Hackensack Meridian Health
+3.3",Health Care Services & Hospitals,"Edison, NJ",69,116,92.5,1,0,0,1,0,1,1,0,0,0,0,0,1,1
+"Senior Data Scientist – Image Analytics, Novartis AI Innovation Lab","Novartis
+3.9",Biotech & Pharmaceuticals,"Cambridge, MA",69,116,92.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Net2Source Inc.
+3.2",Staffing & Outsourcing,"Alpharetta, GA",69,116,92.5,1,1,0,1,1,0,0,0,1,1,0,0,1,1
+Data Scientist,"The Trade Desk
+3.2",Internet,"Boulder, CO",69,116,92.5,1,1,0,1,0,0,0,1,1,0,0,0,1,0
+Data Scientist- Industrial Discrete Sector Industry,"IBM
+3.7",IT Services,"Atlanta, GA",69,116,92.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Knowesis Inc.
+4.4",Consulting,"Falls Church, VA",69,116,92.5,1,1,0,1,0,1,0,0,0,1,0,0,0,0
+Data Scientist,"MoTek Technologies
+3.1",IT Services,"Mountain View, CA",69,116,92.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"The Davey Tree Expert Company
+3.3",Timber Operations,"Kent, OH",69,116,92.5,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Scientist,"HPOne
+3.5",Insurance Carriers,"Trumbull, CT",69,116,92.5,1,0,1,1,0,1,0,0,0,0,0,0,1,0
+Data Scientist,Stride Search,,"San Francisco, CA",69,116,92.5,1,0,0,1,0,0,0,0,0,0,0,0,1,0
+Machine Learning Engineer,"Software Engineering Institute
+2.6",Colleges & Universities,"Pittsburgh, PA",69,116,92.5,1,0,0,1,0,0,0,0,0,0,1,1,1,0
+Data Scientist,Blue Cloak LLC,,"Sterling, VA",69,116,92.5,1,1,0,1,0,1,0,1,1,1,1,0,1,0
+Data Scientist,"TBWA\Chiat\Day
+2.7",Advertising & Marketing,"New York, NY",69,116,92.5,1,1,1,0,0,1,1,0,0,0,0,0,0,0
+Data Scientist,"ThreeBridge Solutions
+3.5",Consulting,"Alpharetta, GA",69,116,92.5,1,1,0,1,1,0,0,0,0,0,1,0,0,0
+Data Scientist,"Numeric, LLC
+3.2",Staffing & Outsourcing,"Philadelphia, PA",69,116,92.5,1,1,0,1,0,0,0,1,1,1,0,0,0,0
+Data Analyst - Unilever Prestige,"Dermalogica
+3.8",Consumer Products Manufacturing,"Carson, CA",69,116,92.5,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Centraprise
+4.2",IT Services,"Foster City, CA",69,116,92.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"TechProjects
+4.8",IT Services,"New York, NY",69,116,92.5,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"DW Simpson
+4.2",Staffing & Outsourcing,"Frederick, MD",69,116,92.5,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data & Machine Learning Scientist,"Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Chicago, IL",31,56,43.5,1,1,0,1,1,0,0,1,0,0,1,1,0,0
+Data Scientist,"Grid Dynamics
+4.0",Enterprise Software & Network Solutions,"Santa Clara, CA",31,56,43.5,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+"VP, Data Science","7Park Data
+3.9",Research & Development,"New York, NY",31,56,43.5,1,0,0,1,1,0,0,0,1,0,0,0,0,0
+Senior Business Intelligence Analyst,"Protolabs
+3.7",Miscellaneous Manufacturing,"Maple Plain, MN",31,56,43.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"LinQuest
+3.9",Aerospace & Defense,"Colorado Springs, CO",31,56,43.5,1,1,1,0,0,1,1,0,0,0,0,0,0,0
+Data Engineer - Kafka,"Western Digital
+3.5",Computer Hardware & Software,"San Jose, CA",31,56,43.5,1,0,0,1,1,0,0,1,1,1,0,0,1,1
+Data Scientist,"Trexquant Investment
+4.0",Investment Banking & Asset Management,United States,31,56,43.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Ameritas Life Insurance Corp
+3.0",Insurance Agencies & Brokerages,"Cincinnati, OH",31,56,43.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Fleetcor
+3.7",Financial Transaction Processing,"Atlanta, GA",31,56,43.5,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Radiant Digital
+4.5",,"Washington, DC",31,56,43.5,1,1,0,0,0,0,0,0,1,1,0,0,1,0
+Data Scientist,"Child Care Aware of America
+2.8",Social Assistance,"Arlington, VA",31,56,43.5,1,0,0,1,1,0,0,1,0,0,0,0,0,0
+Data Scientist,"IntelliPro Group Inc.
+4.1",,"Santa Clara, CA",31,56,43.5,1,0,0,1,0,0,0,0,0,1,0,0,0,0
+In-Line Inspection Data Analyst,"Quest Integrity
+2.9",Oil & Gas Services,"Tulsa, OK",31,56,43.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Praxis Engineering
+4.7",Computer Hardware & Software,"Chantilly, VA",31,56,43.5,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"USI
+3.4",Construction,"Southfield, MI",31,56,43.5,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+Data Scientist,"Apex Systems
+3.9",Staffing & Outsourcing,"San Francisco, CA",31,56,43.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Pragmatics, Inc.
+2.9",IT Services,United States,31,56,43.5,1,0,0,0,0,0,0,0,0,1,0,0,1,1
+Decision Scientist,"Johns Hopkins University Applied Physics Laboratory
+4.5",Aerospace & Defense,"Laurel, MD",31,56,43.5,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Cambridge Mobile Telematics
+4.9",Enterprise Software & Network Solutions,"Cambridge, MA",31,56,43.5,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist - TS/SCI FSP or CI Required,"Phoenix Operations Group
+5.0",IT Services,"Annapolis Junction, MD",31,56,43.5,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+"Data Scientist, Applied Machine Learning - Bay Area","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",95,119,107.0,1,1,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"The Knot Worldwide
+3.5",Internet,"Washington, DC",95,119,107.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Crossover Health
+3.5",Health Care Services & Hospitals,"San Clemente, CA",95,119,107.0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Lorven Technologies Inc
+4.0",Accounting,"New York, NY",95,119,107.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Analyst,"Nolij Consulting
+3.9",Consulting,"Falls Church, VA",95,119,107.0,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Dice.com
+3.4",Staffing & Outsourcing,"Newton, MA",95,119,107.0,0,1,0,1,1,0,0,0,0,0,1,1,0,0
+Data Scientist,"Gap Inc.
+3.5","Department, Clothing, & Shoe Stores","San Francisco, CA",95,119,107.0,1,1,0,1,1,0,0,0,1,0,1,0,0,0
+Data Scientist,"Tygart Technology, Inc
+4.7",,"Washington, DC",95,119,107.0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,Hatch Data Inc,,"San Francisco, CA",95,119,107.0,1,0,0,1,0,0,0,1,1,0,0,0,0,0
+Data Scientist,"Murray Resources
+4.6",Staffing & Outsourcing,"The Woodlands, TX",95,119,107.0,1,1,0,0,0,1,0,0,0,1,0,0,0,1
+Data Scientist,"New York Technology Partners
+4.0",Computer Hardware & Software,"Seattle, WA",95,119,107.0,1,1,0,1,1,0,0,1,1,1,0,0,0,0
+Data Scientist,"Two95 International Inc.
+4.0",Staffing & Outsourcing,"Chicago, IL",95,119,107.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Sophinea,,"Chantilly, VA",95,119,107.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"CRS Group
+4.7",Staffing & Outsourcing,"Chicago, IL",95,119,107.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Blackstone Talent Group
+3.5",Consulting,"San Francisco, CA",95,119,107.0,1,0,0,1,1,0,0,1,0,0,0,0,0,0
+Data Scientist - TS/SCI Required,"Phoenix Operations Group
+5.0",IT Services,"Baltimore, MD",95,119,107.0,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Senior Principal Data Scientist (Python/R),"Roche
+4.1",Biotech & Pharmaceuticals,"Pleasanton, CA",212,331,271.5,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+"Real World Science, Data Scientist","AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Wilmington, DE",212,331,271.5,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"Creative Circle
+3.6",Staffing & Outsourcing,United States,212,331,271.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist(s)/Machine Learning Engineer,"Blue Horizon Tek Solutions
+5.0",Staffing & Outsourcing,"New York, NY",212,331,271.5,1,0,0,1,0,0,0,0,0,0,0,0,1,0
+Senior Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",212,331,271.5,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Sharpedge Solutions Inc
+4.7",Publishing,"Seattle, WA",212,331,271.5,1,1,0,1,0,0,0,1,1,1,0,0,0,0
+Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",212,331,271.5,1,1,0,1,1,1,0,0,1,1,0,0,1,1
+Data Scientist,"Alaka`ina Foundation Family of Companies
+3.6",,"Fort Sam Houston, TX",212,331,271.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+ENGINEER - COMPUTER SCIENTIST - RESEARCH COMPUTER SCIENTIST - SIGNAL PROCESSING - SAN ANTONIO OR,"Southwest Research Institute
+3.9",Research & Development,"Oklahoma City, OK",212,331,271.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Hexagon US Federal
+2.7",Aerospace & Defense,"Lexington Park, MD",212,331,271.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Science Software Engineer,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",212,331,271.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Scientist / Group Lead, Cancer Biology",Monte Rosa Therapeutics,,"Cambridge, MA",212,331,271.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Comtech Global Inc
+4.0","Health, Beauty, & Fitness","Washington, DC",212,331,271.5,1,1,0,1,0,1,1,1,1,1,0,0,1,0
+Data Scientist,"Aveshka, Inc.
+3.8",IT Services,"Washington, DC",212,331,271.5,1,1,1,1,0,0,0,0,1,0,0,0,0,0
+"Manager, Field Application Scientist, Southeast","10x Genomics
+4.2",Biotech & Pharmaceuticals,"Raleigh, NC",212,331,271.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+COMPUTER SCIENTIST - ENGINEER - RESEARCH COMPUTER SCIENTIST - SIGNAL PROCESSING,"Southwest Research Institute
+3.9",Research & Development,"Dayton, OH",212,331,271.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,CompuForce,,"New York, NY",212,331,271.5,0,0,0,1,0,0,0,1,1,1,0,0,0,0
+Data Scientist,"Smith Hanley Associates
+4.5",Staffing & Outsourcing,"Washington, DC",212,331,271.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Scientist - Machine Learning,"Allen Institute
+3.5",Research & Development,"Seattle, WA",212,331,271.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"1-800-Flowers
+2.7",Wholesale,"New York, NY",212,331,271.5,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Aptive
+3.5",Consulting,"Washington, DC",212,331,271.5,1,1,0,1,0,1,1,0,0,0,0,0,1,1
+Data Scientist - Image and Video Analytics,"The Mom Project
+4.9",Staffing & Outsourcing,"Longmont, CO",66,112,89.0,1,0,0,1,1,0,0,1,1,1,1,0,0,0
+Data Scientist,"Powertek
+3.6",IT Services,"Washington, DC",66,112,89.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"JCD Staffing
+5.0",,"Washington, DC",66,112,89.0,1,1,0,1,0,1,1,0,0,0,0,0,1,1
+Data Scientist,"Bayside Solutions
+3.1",Staffing & Outsourcing,"Sunnyvale, CA",66,112,89.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Senior Data Engineer,"Thumbtack
+3.9",Internet,"San Francisco, CA",66,112,89.0,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"MILVETS Systems Technology, Inc.
+3.4",IT Services,"Patuxent, Anne Arundel, MD",66,112,89.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Machine Learning Scientist / Engineer,"Apple
+4.1",Computer Hardware & Software,"Santa Clara, CA",66,112,89.0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+Data Scientist,"Kforce
+4.1",Staffing & Outsourcing,"Fairfax, VA",66,112,89.0,0,0,0,1,0,0,0,0,0,0,1,1,0,0
+Sr. Data Scientist,"Evolve Vacation Rental
+3.5",Travel Agencies,"Denver, CO",66,112,89.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+"Intelligence Data Analyst, Senior","The Buffalo Group
+4.3",IT Services,"Fort Belvoir, VA",66,112,89.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Science Analyst,"OppLoans
+4.4",Lending,"Chicago, IL",66,112,89.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"AgreeYa Solutions
+3.8",IT Services,"Thousand Oaks, CA",66,112,89.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Carolina Power & Light Co
+3.7",Energy,"McLean, VA",66,112,89.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+COMPUTER SCIENTIST - ENGINEER - RESEARCH COMPUTER SCIENTIST - TRANSPORTATION TECHNOLOGY,"Southwest Research Institute
+3.9",Research & Development,"San Antonio, TX",66,112,89.0,1,1,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Brillient
+3.9",IT Services,"Silver Spring, MD",66,112,89.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Modeler (Analytical Systems),"MassMutual
+3.7",Insurance Carriers,"Boston, MA",66,112,89.0,0,1,0,0,0,0,0,0,1,1,0,0,0,0
+Data Scientist,"Xator Corporation
+2.9",IT Services,"Washington, DC",66,112,89.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"HAN IT Staffing Inc.
+4.6",IT Services,"New York, NY",66,112,89.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Infinitive Inc
+3.4",Enterprise Software & Network Solutions,"McLean, VA",66,112,89.0,1,1,0,1,0,0,0,1,1,1,0,0,1,0
+"Data Engineer (Analytics, SQL, Python, AWS)","Travelers
+4.0",Insurance Carriers,"Hartford, CT",66,112,89.0,1,1,0,0,0,0,0,1,1,0,0,0,0,0
+Data Scientist 3 (718),"Amyris
+3.3",Biotech & Pharmaceuticals,"Emeryville, CA",128,201,164.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Lightspeed Systems
+4.3",Computer Hardware & Software,"Austin, TX",128,201,164.5,1,1,0,1,1,0,0,1,0,0,1,0,0,0
+Senior Data Scientist,"Thumbtack
+3.9",Internet,"San Francisco, CA",128,201,164.5,1,0,0,1,0,0,0,0,1,1,0,0,0,0
+Senior Data Analyst - Finance & Platform Analytics,"Twitch
+3.6",Internet,"San Francisco, CA",128,201,164.5,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Software Engineer - Machine Learning & Data Science (Applied Intelligence Services Team),"New Relic
+4.7",Computer Hardware & Software,"Portland, OR",128,201,164.5,1,0,0,1,0,0,0,0,0,0,0,0,1,1
+IT Partner Digital Health Technology and Data Science,"Biogen
+3.6",Biotech & Pharmaceuticals,"Cambridge, MA",128,201,164.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,HireAi,,"San Francisco, CA",128,201,164.5,1,1,0,1,0,1,0,0,1,0,0,0,1,1
+"Senior Machine Learning Scientist - Bay Area, CA","Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Redwood City, CA",128,201,164.5,1,1,0,1,0,0,0,1,0,0,1,1,0,0
+Data Scientist,"ICW Group
+3.3",Insurance Carriers,"San Diego, CA",128,201,164.5,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Clinical Data Analyst,"NYSTEC
+3.8",Consulting,"New York, NY",128,201,164.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"E3 Federal Solutions
+4.5",Consulting,"Chantilly, VA",128,201,164.5,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+Data Engineer,"Kingfisher Systems
+4.5",Federal Agencies,"Falls Church, VA",128,201,164.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist Technical Specialist,"Peraton
+3.4",Aerospace & Defense,"Chantilly, VA",128,201,164.5,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Senior Data Scientist,"Group O
+3.1",Staffing & Outsourcing,"Chicago, IL",128,201,164.5,1,0,0,1,1,0,0,0,0,1,0,0,0,0
+Data Science Manager,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",128,201,164.5,1,1,0,1,0,0,0,0,1,1,0,0,0,0
+Computer Vision / Deep Learning Scientist,"Tempus Labs
+3.3",Biotech & Pharmaceuticals,"Chicago, IL",128,201,164.5,0,0,0,1,1,0,0,1,0,0,1,1,0,0
+Big Data Engineer,"CaptiveAire
+4.1",Industrial Manufacturing,"Raleigh, NC",128,201,164.5,1,1,0,1,0,0,1,0,1,0,0,0,0,0
+Data Architect,"LSQ
+4.2",Investment Banking & Asset Management,"Orlando, FL",128,201,164.5,1,1,0,0,0,0,0,1,1,1,0,0,1,1
+Machine Learning Engineer,"Temboo
+3.9",IT Services,"New York, NY",128,201,164.5,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,Kibo,,"Philadelphia, PA",128,201,164.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Aviation AI/ML Data Scientist,"MITRE
+3.3",Federal Agencies,"McLean, VA",128,201,164.5,1,0,0,1,1,1,0,0,1,1,1,1,0,0
+Data Scientist,"Mars
+3.9",Food & Beverage Manufacturing,United States,138,158,148.0,1,0,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist / Applied Mathematician,"Fullpower Technologies, Inc.
+4.5",Computer Hardware & Software,"Santa Cruz, CA",138,158,148.0,1,1,0,1,1,0,0,1,0,0,1,1,0,0
+"Machine Learning Engineer, Sr.","AeroVironment
+4.2",Aerospace & Defense,"Simi Valley, CA",138,158,148.0,1,0,1,1,1,0,0,0,0,0,1,0,0,1
+Data Scientist (TS/SCI w/ Poly),"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",138,158,148.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Weapons and Sensors Engineer/Scientist,"Dynetics
+4.0",Aerospace & Defense,"Huntsville, AL",138,158,148.0,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Applied Computer Scientist,"Systems & Technology Research
+4.5",Aerospace & Defense,"Woburn, MA",138,158,148.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Senior Data Analyst,"Novetta
+4.5",Enterprise Software & Network Solutions,"Herndon, VA",138,158,148.0,1,1,0,1,0,0,0,0,0,0,0,0,1,0
+Information Systems Engineering Specialist (Engineering Scientist),"Applied Research Laboratories
+3.8",Colleges & Universities,"Austin, TX",138,158,148.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+Cloud Data Engineer (Azure),"Navy Federal Credit Union
+3.9",Banks & Credit Unions,"Merrifield, VA",138,158,148.0,0,1,0,0,0,1,1,0,0,0,0,0,0,0
+Scientist/Research Associate-Metabolic Engineering,"Conagen
+2.0",Biotech & Pharmaceuticals,"New Bedford, MA",138,158,148.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Vice President, Biometrics and Clinical Data Management","Alector
+4.8",Biotech & Pharmaceuticals,"South San Francisco, CA",138,158,148.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Enterprise Data Analyst (Enterprise Portfolio Management Office),"Navy Federal Credit Union
+3.9",Banks & Credit Unions,"Merrifield, VA",138,158,148.0,0,1,0,0,0,1,1,0,1,0,0,0,0,0
+Senior Scientist - Toxicologist - Product Integrity (Stewardship),"Reynolds American
+3.3",Consumer Products Manufacturing,"Winston-Salem, NC",138,158,148.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Lead Data Scientist – Network Analysis and Control,"MITRE
+3.3",Federal Agencies,"Bedford, MA",138,158,148.0,1,0,0,1,1,0,0,1,1,1,0,0,1,0
+Senior Machine Learning Engineer,"LifeOmic
+5.0",Enterprise Software & Network Solutions,"Raleigh, NC",138,158,148.0,0,0,0,1,0,0,0,1,1,0,1,1,0,0
+"Sr. Research Associate/ Scientist, NGS prep & Molecular Genomics","Homology Medicines, Inc.
+4.4",,"New Bedford, MA",138,158,148.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Spectrum Communications and Consulting
+3.4",Advertising & Marketing,"Chicago, IL",138,158,148.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Developer III - Data Science,"Inland Empire Health Plan
+3.3",Health Care Services & Hospitals,"Rancho Cucamonga, CA",138,158,148.0,0,1,1,0,0,1,1,0,0,0,0,0,0,0
+Senior Data Engineer,"Affinity Solutions
+2.9",Advertising & Marketing,"New York, NY",138,158,148.0,1,1,0,1,0,1,0,0,1,1,0,0,0,0
+Hydrogen/Tritium Materials Scientist (Experienced),"Sandia National Laboratories
+3.8",Federal Agencies,"Livermore, CA",138,158,148.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Engineer,"Maxar Technologies
+3.5",Aerospace & Defense,"McLean, VA",138,158,148.0,1,0,0,0,0,0,0,1,0,0,0,0,1,0
+Patient Safety- Associate Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",80,132,106.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Autodesk
+4.0",Computer Hardware & Software,"San Francisco, CA",80,132,106.0,1,1,0,1,0,0,0,0,1,1,1,0,1,0
+Data Scientist,"USI
+3.4",Construction,"Southfield, MI",80,132,106.0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+Data Scientist,"GSK
+3.9",Biotech & Pharmaceuticals,"Collegeville, PA",80,132,106.0,1,1,0,0,0,1,0,0,0,1,0,0,1,0
+Data Scientist,"CIA
+3.8",Federal Agencies,"Washington, DC",80,132,106.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Maven Wave Partners
+4.5",Consulting,"Chicago, IL",80,132,106.0,1,1,0,1,0,1,0,1,0,1,0,0,1,0
+Data Scientist,"Ovative Group
+4.3",Advertising & Marketing,"Minneapolis, MN",80,132,106.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Kognetics
+3.6",,"Gahanna, OH",80,132,106.0,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"Envision Healthcare
+2.9",Health Care Services & Hospitals,"Nashville, TN",80,132,106.0,1,1,0,1,0,1,0,1,1,1,0,0,1,1
+Data Scientist,"Pragmatics, Inc.
+2.9",IT Services,United States,80,132,106.0,1,0,0,0,0,0,0,0,0,1,0,0,1,1
+Data Scientist,"ConsumerTrack
+3.2",Internet,California,80,132,106.0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+Decision Scientist,"Johns Hopkins University Applied Physics Laboratory
+4.5",Aerospace & Defense,"Laurel, MD",80,132,106.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Data Scientist - TS/SCI FSP or CI Required,"Phoenix Operations Group
+5.0",IT Services,"Annapolis Junction, MD",80,132,106.0,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Crossover Health
+3.5",Health Care Services & Hospitals,"San Clemente, CA",80,132,106.0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"Lorven Technologies Inc
+4.0",Accounting,"New York, NY",80,132,106.0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Meridian Knowledge Solutions
+4.4",Enterprise Software & Network Solutions,"Washington, DC",80,132,106.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"UST Global
+4.2",IT Services,"Atlanta, GA",80,132,106.0,1,0,0,0,0,0,0,1,1,1,0,0,1,0
+Data Scientist,"IMG Systems
+3.2",Consulting,"Plano, TX",80,132,106.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Trident Systems Inc
+3.4",Aerospace & Defense,"Fairfax, VA",80,132,106.0,0,0,0,1,0,0,0,0,0,0,1,1,0,0
+Data Scientist,"Tygart Technology, Inc
+4.7",,"Washington, DC",80,132,106.0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+(Sr.) Data Scientist -,"Merrick Bank
+3.6",Banks & Credit Unions,Utah,87,141,114.0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+Senior Data Scientist,"ManTech
+4.2",Research & Development,"Alexandria, VA",87,141,114.0,1,1,0,1,0,1,0,0,1,1,0,0,1,0
+Data Scientist,"GrainBridge, LLC",,"Omaha, NE",87,141,114.0,1,1,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"First Health Group
+3.2",Insurance Carriers,"Wellesley, MA",87,141,114.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,Sprezzatura Management Consulting,,"Washington, VA",87,141,114.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Progress Rail, A Caterpillar Company
+2.8",Rail,"Fort Worth, TX",87,141,114.0,1,1,0,1,0,0,0,1,0,0,0,0,0,1
+Data Scientist,"UST Global
+4.2",IT Services,"Atlanta, GA",87,141,114.0,1,0,0,0,0,0,0,1,1,1,0,0,1,0
+Data Scientist,"Axiologic Solutions
+4.5",Aerospace & Defense,"Alexandria, VA",87,141,114.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Data Scientist,"Indigo Slate
+3.0",Consulting,"Bellevue, WA",87,141,114.0,1,0,0,1,1,0,0,0,1,0,1,0,0,0
+Data Scientist,"Cubic
+3.3",Aerospace & Defense,United States,87,141,114.0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"Advanced Bio-Logic Solutions Corp
+4.0",,"Thousand Oaks, CA",87,141,114.0,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Engineer,"Alignment Healthcare
+3.5",Health Care Services & Hospitals,"Orange, CA",87,141,114.0,0,1,0,0,0,1,1,1,1,1,0,0,1,0
+Data Scientist,"WGSN
+3.5",Consulting,"Baltimore, MD",87,141,114.0,1,1,0,1,0,1,0,0,1,1,0,0,0,0
+Data Scientist,"ISYS Technologies, Inc.
+3.6",Computer Hardware & Software,"Herndon, VA",87,141,114.0,1,1,0,0,0,1,0,0,1,1,0,0,1,1
+Data Scientist,"TransVoyant
+3.0",Enterprise Software & Network Solutions,"Alexandria, VA",87,141,114.0,0,0,0,0,0,0,0,0,1,1,0,0,1,0
+Data Scientist/Data Analytics Practitioner,"Noblis
+4.0",Consulting,"Bridgeport, WV",87,141,114.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Murray Resources
+4.6",Staffing & Outsourcing,"The Woodlands, TX",87,141,114.0,1,1,0,0,0,1,0,0,0,1,0,0,0,1
+Data Scientist,"Geotab
+4.3",Computer Hardware & Software,"Oakville, CA",87,141,114.0,1,1,0,1,1,0,0,0,1,0,1,1,0,0
+Data Scientist,"CRS Group
+4.7",Staffing & Outsourcing,"Chicago, IL",87,141,114.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"EGlobalTech
+3.7",IT Services,"Arlington, VA",87,141,114.0,1,0,1,1,0,0,0,1,0,0,0,0,0,0
+"Data Scientist, Kinship - NYC/Portland","Mars
+3.9",Food & Beverage Manufacturing,"New York, NY",92,155,123.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Avlino
+4.9",Enterprise Software & Network Solutions,New Jersey,92,155,123.5,1,0,0,1,0,0,0,0,1,1,1,0,1,1
+Data Scientist,"Central Business Solutions, Inc
+3.0",Consulting,"Seattle, WA",92,155,123.5,1,1,0,1,1,0,0,1,1,1,0,0,0,0
+Data Scientist,"KeHE Distributors
+2.5",Wholesale,"Naperville, IL",92,155,123.5,1,1,0,1,1,1,1,1,1,1,0,0,0,0
+Data Scientist,"Blackstone Talent Group
+3.5",Consulting,"San Francisco, CA",92,155,123.5,1,0,0,1,1,0,0,1,0,0,0,0,0,0
+Data Scientist - TS/SCI Required,"Phoenix Operations Group
+5.0",IT Services,"Baltimore, MD",92,155,123.5,1,0,0,1,0,0,0,0,1,0,0,0,0,0
+Data Scientist,Sophinea,,"Chantilly, VA",92,155,123.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Senior Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",92,155,123.5,1,1,0,1,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Moxie Software
+3.0",Enterprise Software & Network Solutions,"Bellevue, WA",92,155,123.5,1,0,0,0,0,0,0,0,1,1,0,0,1,0
+Data Scientist(s)/Machine Learning Engineer,"Blue Horizon Tek Solutions
+5.0",Staffing & Outsourcing,"New York, NY",92,155,123.5,1,0,0,1,0,0,0,0,0,0,0,0,1,0
+Data Scientist,"Unicom Technologies INC
+4.7",IT Services,"Chicago, IL",92,155,123.5,1,1,0,1,0,0,0,1,1,1,1,0,0,0
+Data Engineer,"Americo Life
+3.3",Insurance Carriers,"Kansas City, MO",92,155,123.5,1,1,0,0,0,0,0,1,1,1,0,0,1,0
+Data Scientist,"Tokio Marine HCC
+3.3",Insurance Carriers,"Houston, TX",92,155,123.5,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"CACI International
+3.5",Aerospace & Defense,"Chantilly, VA",92,155,123.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AI/ML - Machine Learning Scientist, Siri Understanding","Apple
+4.1",Computer Hardware & Software,"Santa Clara, CA",92,155,123.5,1,0,0,1,1,0,0,0,0,0,1,1,0,1
+Data Scientist,"Maxar Technologies
+3.5",Aerospace & Defense,"Herndon, VA",92,155,123.5,1,1,0,1,1,1,0,0,1,1,0,0,1,1
+ENGINEER - COMPUTER SCIENTIST - RESEARCH COMPUTER SCIENTIST - SIGNAL PROCESSING - SAN ANTONIO OR,"Southwest Research Institute
+3.9",Research & Development,"Oklahoma City, OK",92,155,123.5,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+Data Scientist,"Compass Consulting Group
+4.7",Consulting,"Thousand Oaks, CA",92,155,123.5,1,1,0,1,1,0,0,0,0,0,0,0,0,0
+Data Science Software Engineer,"Klaviyo
+4.8",Computer Hardware & Software,"Boston, MA",92,155,123.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+"Scientist / Group Lead, Cancer Biology",Monte Rosa Therapeutics,,"Cambridge, MA",92,155,123.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AI Ops Data Scientist,"AstraZeneca
+4.0",Biotech & Pharmaceuticals,"Gaithersburg, MD",92,155,123.5,1,1,0,1,0,0,0,1,1,1,0,0,0,0
+Senior Data Scientist,"GutCheck
+3.8",Advertising & Marketing,"Denver, CO",105,167,136.0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+Sr. ML/Data Scientist - AI/NLP/Chatbot,"Juniper Networks
+3.8",Telecommunications Services,"Cupertino, CA",105,167,136.0,1,0,0,1,0,0,0,1,1,0,1,0,0,0
+Data Scientist,"Hexagon US Federal
+2.7",Aerospace & Defense,"Lexington Park, MD",105,167,136.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Comtech Global Inc
+4.0","Health, Beauty, & Fitness","Washington, DC",105,167,136.0,1,1,0,1,0,1,1,1,1,1,0,0,1,0
+Data Scientist,Berico Technologies,,"Fort Belvoir, VA",105,167,136.0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+Data Scientist,Kehe Food Distributors,,"Naperville, IL",105,167,136.0,1,1,0,1,1,1,1,1,1,1,0,0,0,0
+Data Scientist,"Aveshka, Inc.
+3.8",IT Services,"Washington, DC",105,167,136.0,1,1,1,1,0,0,0,0,1,0,0,0,0,0
+Data Scientist,"Perspecta
+3.2",Aerospace & Defense,"Adelphi, MD",105,167,136.0,1,0,0,1,0,0,0,0,0,1,0,0,1,1
+Data Scientist,Pactera Edge,,"Redmond, WA",105,167,136.0,1,1,0,0,1,0,0,0,0,0,0,0,0,0
+Data Scientist,"Qurate Retail Group
+3.6",Other Retail Stores,"West Chester, PA",105,167,136.0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+Data Scientist,"SolutionIT, Inc.
+4.4",,"Edison, NJ",105,167,136.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"A-Line Staffing Solutions
+4.1",Staffing & Outsourcing,"Durham, NC",105,167,136.0,1,1,0,1,1,0,0,0,1,1,1,1,0,0
+Data Scientist,Clear Ridge Defense,,"Quantico, VA",105,167,136.0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+Data Scientist,"Criterion Systems, Inc.
+3.8",IT Services,"Vienna, VA",105,167,136.0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"Foundation Medicine
+4.0",Biotech & Pharmaceuticals,"Boston, MA",105,167,136.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,"TRANZACT
+3.6",Advertising & Marketing,"Fort Lee, NJ",105,167,136.0,1,1,1,1,0,1,1,0,0,1,0,0,0,0
+Data Scientist,JKGT,,"San Francisco, CA",105,167,136.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Data Scientist,AccessHope,,"Irwindale, CA",105,167,136.0,1,1,0,1,0,1,1,0,0,1,0,0,1,1
+Data Scientist,"ChaTeck Incorporated
+5.0",Advertising & Marketing,"San Francisco, CA",105,167,136.0,1,0,0,1,1,0,0,0,1,1,1,1,1,0
+Data Scientist,"1-800-Flowers
+2.7",Wholesale,"New York, NY",105,167,136.0,1,1,1,0,0,1,0,0,0,0,0,0,0,0

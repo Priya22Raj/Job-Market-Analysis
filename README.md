@@ -35,6 +35,18 @@ industries, and job locations.
 - Source: Historical Glassdoor job postings
 - Salary currency: USD
 
+## Dataset Source and License
+
+- Platform: Kaggle
+- Dataset: Data Science Job Postings
+- Original Data Source: Glassdoor
+- Dataset ID: 1201000
+- Listed License: CC0 (Public Domain)
+- https://creativecommons.org/publicdomain/zero/1.0/
+
+The dataset has been cleaned and processed for
+educational and portfolio purposes.
+
 ## Project Workflow
 
 1. Dataset collection

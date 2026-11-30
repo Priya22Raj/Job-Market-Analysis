@@ -3,17 +3,16 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-import re
+
 
 st.set_page_config(
     page_title="Job Market Analysis",
     page_icon="📊",
     layout="wide"
 )
-
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/Salary_Analysis.csv")
+    return pd.read_csv("data/Deployment_Data.csv")
 
 df = load_data()
 
@@ -203,19 +202,11 @@ skills = [
     "C++"
 ]
 
-descriptions = filtered_df["Job Description"].fillna("")
-
 skill_results = []
 
 for skill in skills:
 
-    pattern = r"(?<!\w)" + re.escape(skill) + r"(?!\w)"
-
-    count = descriptions.str.contains(
-        pattern,
-        case=False,
-        regex=True
-    ).sum()
+    count = int(filtered_df[skill].sum())
 
     percentage = (
         count / len(filtered_df) * 100
