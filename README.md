@@ -1,5 +1,14 @@
 # Data Science Job Market Analysis
 
+## Live Dashboard
+
+Explore the interactive Data Science Job Market Analysis dashboard:
+
+[Launch Live Dashboard](https://priya-job-market-analysis.streamlit.app)
+
+The dashboard allows users to explore job demand, salary estimates,
+technical skills, industries, and locations using interactive filters.
+
 ## Project Overview
 
 An end-to-end Data Science project that analyzes historical
