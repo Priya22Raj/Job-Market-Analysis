@@ -94,12 +94,14 @@ df["Company Name"] = (
 # CHART STYLING FUNCTION
 def style_chart(fig, color, height=450):
 
-fig.update_traces(
-    marker_color=color,
-    marker_line_width=0,
-    cliponaxis=False,
-    width=0.35
-)
+    
+    fig.update_traces(
+        marker_color=color,
+        marker_line_width=0,
+        cliponaxis=False,
+        width=0.35
+    )
+
     fig.update_layout(
         template="plotly_dark",
         paper_bgcolor="#1E293B",
